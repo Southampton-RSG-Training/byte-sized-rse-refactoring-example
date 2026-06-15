@@ -1,7 +1,7 @@
 from csv import DictReader
-import re
-from operator import itemgetter
 import json
+from operator import itemgetter
+import re
 
 filename = "data/simplified_coffee_ratings.csv"
 country = "Colombia"

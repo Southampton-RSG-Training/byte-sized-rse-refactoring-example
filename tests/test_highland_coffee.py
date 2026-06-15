@@ -7,7 +7,6 @@ import unittest
 
 from highland_coffee_analysis import highland_coffee_report
 
-
 # Where to look for test input and result data
 TEST_DIR = Path(__file__).parent / "test_data"
 
@@ -34,9 +33,9 @@ class TestHighlandCoffeeAnalysis(unittest.TestCase):
 
             # Test that the output is what we expect
             self.assertEqual(out.getvalue(), comparison_stdout)
-            
+
             # Test the JSON output matches when read back in
             with open(output_file) as f:
                 result_json = json.load(f)
-            
+
             self.assertEqual(result_json, comparison_json)
